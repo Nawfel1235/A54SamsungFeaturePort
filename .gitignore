@@ -1,0 +1,6 @@
+﻿dist/
+*.zip
+*.7z
+*.apk
+*.odex
+*.vdex
